@@ -1,0 +1,4 @@
+# Optional extras (not needed for the core app)
+pydicom>=2.4        # DICOM upload support
+kaggle>=1.6         # dataset download script
+google-genai        # optional Gemini integration (NOT yet implemented in this version)

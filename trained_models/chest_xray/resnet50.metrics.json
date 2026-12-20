@@ -1,0 +1,49 @@
+{
+  "split": "test",
+  "n_test": 250,
+  "n_train": 800,
+  "quick_mode": false,
+  "avg_latency_ms": 102.8,
+  "model_size_mb": 94.5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.183189525604248,
+      "val_loss": 1.0599638118743897,
+      "val_acc": 0.8885714411735535
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9462089443206787,
+      "val_loss": 0.7686521072387695,
+      "val_acc": 0.9357143044471741
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7304741716384888,
+      "val_loss": 0.5801027874946594,
+      "val_acc": 0.9340000152587891
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5020392042398453,
+      "val_loss": 0.3529738519191742,
+      "val_acc": 0.9362857341766357
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.32383363485336303,
+      "val_loss": 0.22889546406269073,
+      "val_acc": 0.9585714340209961
+    }
+  ],
+  "dice": null,
+  "iou": null,
+  "bleu4": null,
+  "accuracy": 0.922,
+  "precision": 0.18661740558292284,
+  "recall": 0.04662748691494336,
+  "f1": 0.06921950598421187,
+  "auroc": 0.6294422109871824,
+  "note": "accuracy = per-label element-wise accuracy; precision/recall/F1 = macro over labels"
+}

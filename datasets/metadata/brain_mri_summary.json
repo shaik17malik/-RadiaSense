@@ -1,0 +1,86 @@
+{
+  "images": 3264,
+  "corrupted": 0,
+  "corrupted_files": [],
+  "duplicates": 237,
+  "duplicate_files": [
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(12).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(29).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(46).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(55).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(6).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(65).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(71).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(79).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(80).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(84).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(90).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(94).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(95).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(97).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image(99).jpg",
+    "brain_tumor_mri\\Testing\\glioma_tumor\\image.jpg",
+    "brain_tumor_mri\\Testing\\meningioma_tumor\\image(24).jpg",
+    "brain_tumor_mri\\Testing\\meningioma_tumor\\image(62).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(33).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(45).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(49).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(50).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(52).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(53).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(54).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(55).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(60).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(61).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(64).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(66).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(67).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(68).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(69).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(70).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(71).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(73).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(75).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(79).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(81).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(84).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(85).jpg",
+    "brain_tumor_mri\\Testing\\no_tumor\\image(9).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(2).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(20).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(21).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(23).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(28).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(3).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(36).jpg",
+    "brain_tumor_mri\\Testing\\pituitary_tumor\\image(37).jpg"
+  ],
+  "top_dimensions": [
+    [
+      "512x512",
+      2341
+    ],
+    [
+      "236x236",
+      79
+    ],
+    [
+      "225x225",
+      43
+    ],
+    [
+      "442x442",
+      22
+    ],
+    [
+      "256x256",
+      18
+    ]
+  ],
+  "folder_counts": {
+    "meningioma_tumor": 937,
+    "glioma_tumor": 926,
+    "pituitary_tumor": 901,
+    "no_tumor": 500
+  }
+}

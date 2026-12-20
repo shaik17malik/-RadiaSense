@@ -1,0 +1,4 @@
+brain: 3027 images; splits {'train': 2307, 'val': 406, 'test': 314}
+chest: 1300 images; splits {'train': 800, 'val': 250, 'test': 250}
+brain_mri_summary: 3264 images, 0 corrupted, 237 duplicates
+nih_cxr14_summary: 1300 images, 0 corrupted, 250 duplicates
