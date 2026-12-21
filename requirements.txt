@@ -1,4 +1,4 @@
-# Core (CPU). If torch fails to install, use: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Core application dependencies. PyTorch CPU wheels are installed separately by Render.
 fastapi>=0.110
 uvicorn[standard]>=0.29
 python-multipart>=0.0.9
@@ -7,8 +7,6 @@ pillow>=10.2
 numpy>=1.26
 pyjwt>=2.8
 reportlab>=4.1
-torch>=2.2
-torchvision>=0.17
 pandas>=2.1
 scikit-learn>=1.4
 matplotlib>=3.8
